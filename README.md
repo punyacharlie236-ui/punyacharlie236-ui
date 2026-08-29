@@ -10,14 +10,14 @@
 
   <br><br>
 
-  <!-- Live Random Programmer Joke (Tema Cyberpunk) -->
-  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder=true&bgColor=00000000&textColor=00f0ff&qColor=c084fc&aColor=22c55e" alt="Daily Programmer Joke" />
+  <!-- Teks Animasi Puitis (Neon Cyan Terang & Estetik) -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1200&color=00F7FF&center=true&vCenter=true&width=650&lines=Tidak+ada+yang+istimewa+di+sini+tuan+nona...;Bumi+fantasi+bertabir+ilusi+%E2%9C%A8;Hanya+ruang+bebas+bermain+dengan+imajinasi+%F0%9F%8C%8C" alt="Poetic Typing Text" />
 
   <br><br>
 
-  <!-- Senjata & Mainan Eksperimen -->
-  <p><b>⚡ Senjata & Mainan Eksperimen ⚡</b></p>
-  <img src="https://skillicons.dev/icons?i=php,js,ts,html,css,vite,mysql,linux,git,github,vscode,figma&theme=dark" alt="Tech Stack" />
+  <!-- Perlengkapan Menjelajah Fantasi -->
+  <p><b>🔮 Perlengkapan Menjelajah Fantasi 🔮</b></p>
+  <img src="https://skillicons.dev/icons?i=linux,bash,php,ts,vite,tailwind,threejs,blender,figma,git,github,vscode&theme=dark" alt="Creative Tech Stack" />
 
 </div>
 
