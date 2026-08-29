@@ -15,9 +15,8 @@
 
   <br><br>
 
-  <!-- Perlengkapan Menjelajah Fantasi -->
-  <p><b>🔮 Perlengkapan Menjelajah Fantasi 🔮</b></p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,php,ts,vite,tailwind,threejs,blender,figma,git,github,vscode&theme=dark" alt="Creative Tech Stack" />
+  <!-- Cyber Audio Frequency Visualizer -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=2500&pause=800&color=c084fc&center=true&vCenter=true&width=550&lines=%E2%96%81%E2%96%82%E2%96%83%E2%96%85%E2%96%87%E2%96%88%E2%96%87%E2%96%85%E2%96%83%E2%96%82%E2%96%81+Playing%3A+Midnight+City+Vibes+%E2%9C%A8;%E2%96%88%E2%96%87%E2%96%85%E2%96%83%E2%96%82%E2%96%81%E2%96%82%E2%96%83%E2%96%85%E2%96%87+Frekuensi%3A+Gelombang+Imajinasi+Bebas;%E2%96%82%E2%96%83%E2%96%85%E2%96%87%E2%96%88%E2%96%87%E2%96%85%E2%96%83%E2%96%82%E2%96%81+Status%3A+Vibing+In+Another+Dimension+%F0%9F%8E%A7" alt="Audio Frequency" />
 
 </div>
 
